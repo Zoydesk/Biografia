@@ -16,5 +16,9 @@
     <P>Cuando era niño vivia en un conjunto cerrado en el cual tenia muchos amigos y salia a jugar con ellos, ya sea a jugar futbol, montar bicicleta o simplementa conversar sobre lo que le gustan los niños, juegos de matar y epicas batallas de rap del frikismo
         e iba al colegio
     </P>
+
+    <h3>Adolescencia</h3>
+
+    <p>En mi adolescencia mi vida solo se basaba en jugar videojuegos y pa rematar cayo pandemia, donde vicie aun mas, especialmente el fortnite, cuando termino la pandemia empece a salir de fietsas y consegui miles de novias</p>
 </body>
 </html>
