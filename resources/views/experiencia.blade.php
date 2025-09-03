@@ -14,5 +14,9 @@
     <h1>2do año</h1>
 
     <p>Trabajando en JavaScript consegui la experiencia necesaria para trabajar en el front end de los desarrollos web, sumandole a esto adquiri la experiencia para trabajar con css</p>
+
+    <h1>3er año</h1>
+
+    <p>En este punto de mi carrera consegui experiencia en desarrollo movil con kotlin, sumando a esto experiencia en el desarrollo de proyectos de software y en aqrquitectura de este mismo</p>
 </body>
 </html>
