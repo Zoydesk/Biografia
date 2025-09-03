@@ -9,3 +9,4 @@ Route::get('/', function () {
 Route::get('/Yo', function () {
     return view('yo');
 });
+

@@ -15,8 +15,8 @@
       --card: #161a31;
       --text: #e6e7ee;
       --muted:#aab0c0;
-      --accent:#6ee7ff; /* celeste */
-      --accent2:#9b87ff; /* lila */
+      --accent:#6ee7ff; 
+      --accent2:#9b87ff; 
       --ring: rgba(110, 231, 255, .35);
       --radius: 18px;
     }
@@ -143,10 +143,10 @@
       font-size: .95rem;
     }
 
-    /* Botoncito opcional */
+    /* Botoncitos */
     .pill{
       display: inline-block;
-      margin: 16px 0 0;
+      margin: 16px 6px 0;
       padding: 10px 14px;
       border-radius: 999px;
       border: 1px solid rgba(255,255,255,.1);
@@ -213,12 +213,15 @@
             Aspiro a lo de una persona común: estabilidad, una esposa y una familia que ame y me ame.
           </p>
 
-          <a class="pill" href="#" onclick="event.preventDefault()">✨ ¡Vamos con toda!</a>
+          <!-- Botones -->
+          <button onclick="window.location.href='{{ route('academia') }}'">Academia</button>
+          <button onclick="window.location.href='{{ route('habilidades') }}'">Habilidades</button>
+          <button onclick="window.location.href='{{ route('experiencia') }}'">Experiencia laboral</button>
+
         </article>
       </div>
     </section>
 
-    
   </main>
 </body>
 </html>
