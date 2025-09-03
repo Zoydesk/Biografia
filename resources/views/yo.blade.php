@@ -19,6 +19,6 @@
 
     <h3>Adolescencia</h3>
 
-    <p>En mi adolescencia mi vida solo se basaba en jugar videojuegos y pa rematar cayo pandemia, donde vicie aun mas, especialmente el fortnite, cuando termino la pandemia empece a salir de fietsas y consegui miles de novias</p>
+    <p>En mi adolescencia mi vida solo se basaba en jugar videojuegos y pa rematar cayo pandemia, donde vicie aun mas, especialmente el fortnite, cuando termino la pandemia empece a salir de fiestas donde hice muchas mas amistades</p>
 </body>
 </html>
