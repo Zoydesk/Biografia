@@ -2,9 +2,6 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
 
 Route::get('/Yo', function () {
     return view('yo');
@@ -13,3 +10,7 @@ Route::get('/Yo', function () {
 Route::get('/exp', function () {
     return view('experiencia'); 
 })->name('exp');
+
+Route::get('/habilidades', function () {
+    return view('habilidades'); 
+})->name('habilidades');

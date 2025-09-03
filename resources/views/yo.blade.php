@@ -245,6 +245,10 @@
           Experiencia laboral
           </button>
 
+          <button class="btn-exp" onclick="window.location.href='{{ route('habilidades') }}'">
+          Habilidades
+          </button>
+
 
         </article>
       </div>
