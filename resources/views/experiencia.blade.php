@@ -10,5 +10,9 @@
     <h1>1er año</h1>
 
     <p>Consegui expriencia trabajando en python especialmente en la orientacion a objetos, creando aplicaciones y recreando juegos basicos como el snake o el pong</p>
+
+    <h1>2do año</h1>
+
+    <p>Trabajando en JavaScript consegui la experiencia necesaria para trabajar en el front end de los desarrollos web, sumandole a esto adquiri la experiencia para trabajar con css</p>
 </body>
 </html>
