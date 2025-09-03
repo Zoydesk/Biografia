@@ -24,5 +24,9 @@
     <h3>Adultez</h3>
 
     <P>Actualmente en mi adultez me dedico a estudiar un carrera profesional, ingenieria de sistemas, voy en 6to semestre y jugar ocacionalmente, pero los gustos cambian ya no juego fortnite ahora juego valorant</P>
+
+    <h3>Metas y aspiraciones</h3>
+
+    <p>Mi meta a corto plazo es graduarme y conseguir trabajo en lo que realmente me gusta, desarrollo web o ciberseguridad, tengo aspiraciones de una persona comun, tener plata, una esposa y familia que me ame y yo ame</p>
 </body>
 </html>
