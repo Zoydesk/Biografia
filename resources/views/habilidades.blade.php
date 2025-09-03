@@ -15,5 +15,9 @@
 
     <p>adquiri habilidades del trabajo en css y JavaScript a su vez aprendiendo sobre el desarrollo web en el front end</p>
 
+    <h3>Tercera habilidad</h3>
+
+    <p>Poseo la habilidad del desarrollo movil interconectando y creando su arquitectura de software, haciendo una mejor gestion de proyectos, tambien conoci las bases de la ciberseguridad para terminar con unas certificaciones aws en ciencia de datos</p>
+
 </body>
 </html>
