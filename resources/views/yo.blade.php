@@ -7,8 +7,14 @@
     <title>Document</title>
 </head>
 <body>
-    <h2>Raul Beltran</h2>
+    <h1>Raul Beltran</h1>
 
     <p>Naci el 12 de diciembre en Barrancabermeja, mis padres son Yesenia Contreras y Raul Beltran, cuento con 2 hermanos una niña y un niño, ambos menores </p>
+
+    <h3>Niñez</h3>
+
+    <P>Cuando era niño vivia en un conjunto cerrado en el cual tenia muchos amigos y salia a jugar con ellos, ya sea a jugar futbol, montar bicicleta o simplementa conversar sobre lo que le gustan los niños, juegos de matar y epicas batallas de rap del frikismo
+        e iba al colegio
+    </P>
 </body>
 </html>
