@@ -20,5 +20,9 @@
     <h3>Adolescencia</h3>
 
     <p>En mi adolescencia mi vida solo se basaba en jugar videojuegos y pa rematar cayo pandemia, donde vicie aun mas, especialmente el fortnite, cuando termino la pandemia empece a salir de fiestas donde hice muchas mas amistades</p>
+
+    <h3>Adultez</h3>
+
+    <P>Actualmente en mi adultez me dedico a estudiar un carrera profesional, ingenieria de sistemas, voy en 6to semestre y jugar ocacionalmente, pero los gustos cambian ya no juego fortnite ahora juego valorant</P>
 </body>
 </html>
