@@ -8,7 +8,33 @@
   <!-- Fuente bonita -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 
+      <style>
+        .btn-exp {
+          background: linear-gradient(135deg, #6ee7ff, #9b87ff);
+          color: #fff;
+          border: none;
+          padding: 12px 28px;
+          border-radius: 12px;
+          font-size: 1rem;
+          font-weight: 600;
+          cursor: pointer;
+          transition: transform 0.2s ease, box-shadow 0.2s ease;
+          box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+        }
+
+        .btn-exp:hover {
+          transform: translateY(-3px);
+          box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+        }
+
+        .btn-exp:active {
+          transform: translateY(0);
+          box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+
   <style>
+    
     :root{
       --bg: #0f1220;
       --bg2: #12162a;
@@ -214,9 +240,11 @@
           </p>
 
           <!-- Botones -->
-          <button onclick="window.location.href='{{ route('academia') }}'">Academia</button>
-          <button onclick="window.location.href='{{ route('habilidades') }}'">Habilidades</button>
-          <button onclick="window.location.href='{{ route('experiencia') }}'">Experiencia laboral</button>
+          <!-- Botón con clase "btn-exp" -->
+          <button class="btn-exp" onclick="window.location.href='{{ route('exp') }}'">
+          Experiencia laboral
+          </button>
+
 
         </article>
       </div>

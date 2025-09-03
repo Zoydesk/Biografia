@@ -1,22 +1,135 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experiencia Laboral</title>
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0f1220;
+      --bg2: #12162a;
+      --card: #161a31;
+      --text: #e6e7ee;
+      --muted: #aab0c0;
+      --accent: #6ee7ff;
+      --accent2: #9b87ff;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, var(--bg), var(--bg2));
+      line-height: 1.7;
+      padding: 32px 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    h1.title {
+      text-align: center;
+      font-size: 2.4rem;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 40px;
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 30px;
+      border-left: 3px solid rgba(255,255,255,.1);
+    }
+
+    .event {
+      margin-bottom: 40px;
+      position: relative;
+      padding-left: 20px;
+    }
+
+    .event::before {
+      content: "";
+      position: absolute;
+      left: -11px;
+      top: 8px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      box-shadow: 0 0 8px rgba(110,231,255,.6);
+    }
+
+    .event h2 {
+      margin: 0 0 10px;
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+
+    .event p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 25px rgba(0,0,0,.4);
+    }
+  </style>
 </head>
 <body>
-    <h1>1er año</h1>
+  <div class="container">
+    <h1 class="title">Mi Experiencia</h1>
 
-    <p>Consegui expriencia trabajando en python especialmente en la orientacion a objetos, creando aplicaciones y recreando juegos basicos como el snake o el pong</p>
+    <div class="timeline">
+      <div class="event">
+        <div class="card">
+          <h2>1er Año</h2>
+          <p>
+            Conseguí experiencia trabajando en <b>Python</b>, especialmente en la orientación a objetos, 
+            creando aplicaciones y recreando juegos básicos como <i>Snake</i> o <i>Pong</i>.
+          </p>
+        </div>
+      </div>
 
-    <h1>2do año</h1>
+      <div class="event">
+        <div class="card">
+          <h2>2do Año</h2>
+          <p>
+            Trabajando en <b>JavaScript</b> adquirí experiencia en el <b>front end</b> de desarrollos web, 
+            sumando a esto conocimiento en <b>CSS</b> para dar estilo y diseño a los proyectos.
+          </p>
+        </div>
+      </div>
 
-    <p>Trabajando en JavaScript consegui la experiencia necesaria para trabajar en el front end de los desarrollos web, sumandole a esto adquiri la experiencia para trabajar con css</p>
-
-    <h1>3er año</h1>
-
-    <p>En este punto de mi carrera consegui experiencia en desarrollo movil con kotlin, sumando a esto experiencia en el desarrollo de proyectos de software y en aqrquitectura de este mismo</p>
+      <div class="event">
+        <div class="card">
+          <h2>3er Año</h2>
+          <p>
+            En este punto de mi carrera obtuve experiencia en <b>desarrollo móvil con Kotlin</b>, además de 
+            trabajar en proyectos de software y adquirir conocimientos en <b>arquitectura de software</b>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
 </body>
 </html>
