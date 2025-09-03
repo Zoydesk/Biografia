@@ -1,16 +1,79 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
+    <title>Academia — Raul Beltran</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p.subtitle {
+            color: #94a3b8;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: rgba(30, 41, 59, 0.9);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            text-align: left;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.6);
+        }
+
+        .card h2 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: #60a5fa;
+        }
+
+        .card p {
+            font-size: 1rem;
+            color: #cbd5e1;
+        }
+    </style>
 </head>
 <body>
-    <h1>Escuela</h1>
-    <p>En la escuela siempre destaque por ocupar los primeros puestos, era un niño estuidoso donde adquiri las habilidades mas importantes de mi vida, las sociales, donde aprendi a convivir en la sociedad y a sobrevivir en ella</p>
-    
-    <h1>Universidad</h1>
-    <p>Aunque aun estoy cursando la universidad (6to semestre) he aprendido bastante y encontra mi vocacion y lo que realmente me gusta y me gutsaria dedicarme toda mi vida, el desarrollo web a pesar de conocer lo basico, obviamente he adquirido mnuchas mas habilidades, pythonm, js, kotlin, etc, y aun sigo aprendiendo, endfocado en mi futuro</p>
+    <div class="container">
+        <h1>Mi Trayectoria Académica</h1>
+        <p class="subtitle">Un vistazo a mi formación desde la escuela hasta la universidad</p>
+
+        <div class="card">
+            <h2>Escuela</h2>
+            <p>En la escuela siempre destaqué por ocupar los primeros puestos. Era un niño estudioso donde adquirí las habilidades más importantes de mi vida: las sociales. Allí aprendí a convivir en la sociedad y a sobrevivir en ella.</p>
+        </div>
+
+        <div class="card">
+            <h2>Universidad</h2>
+            <p>Aunque aún estoy cursando la universidad (6.º semestre), he aprendido bastante y encontré mi vocación: el desarrollo web. A pesar de conocer lo básico, también adquirí muchas más habilidades: Python, JavaScript, Kotlin, entre otras. Sigo aprendiendo y estoy enfocado en mi futuro.</p>
+        </div>
+    </div>
 </body>
 </html>

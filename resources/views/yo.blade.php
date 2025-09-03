@@ -249,6 +249,10 @@
           Habilidades
           </button>
 
+          <button class="btn-exp" onclick="window.location.href='{{ route('academia') }}'">
+          Academia
+          </button>
+
 
         </article>
       </div>
