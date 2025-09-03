@@ -8,5 +8,7 @@
 </head>
 <body>
     <h2>Raul Beltran</h2>
+
+    <p>Naci el 12 de diciembre en Barrancabermeja, mis padres son Yesenia Contreras y Raul Beltran, cuento con 2 hermanos una niña y un niño, ambos menores </p>
 </body>
 </html>
